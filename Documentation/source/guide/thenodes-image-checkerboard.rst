@@ -15,6 +15,7 @@ Usage
 **Box Size** sets the size of the boxes, in pixels, and the four **Color**
 parameters set their colors. The box size is rounded to a whole number of
 pixels, so that all the boxes have the same size.
+See :ref:`net.sf.openfx.CheckerBoardPlugin` for all the parameters.
 
 To draw a grid, set the **Line Color** and **Line Width** (and
 **Centerline Color** and **Centerline Width** for the two lines through the

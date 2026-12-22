@@ -3,10 +3,7 @@
    
 ColorWheel Node
 ===============
-    
-.. toctree::
-    :maxdepth: 2
-    
+
 The ColorWheel node draws a color wheel: a disc where the hue changes around
 the center and the saturation from the center to the edge.
 
@@ -17,6 +14,7 @@ Usage
 
 **Center Saturation**, **Edge Saturation**, **Center Value**, **Edge Value**,
 **Gamma** and **Rotate** change its colors, and **Extent** its size.
+See :ref:`net.sf.openfx.ColorWheel` for all the parameters.
 
 Use it to check a color correction: below, it shows what an HSVTool that
 darkens the reds does.
